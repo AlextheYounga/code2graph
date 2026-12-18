@@ -17,11 +17,11 @@ thiserror = "2"
 
 [dependencies.code2graph]
 path = ".."
-version = "=0.0.0"
+version = "=0.1.0"
 default-features = false
 
 [dev-dependencies.code2graph]
 path = ".."
-version = "=0.0.0"
+version = "=0.1.0"
 default-features = false
 features = ["rust"]
