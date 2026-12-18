@@ -237,7 +237,7 @@ checksum = "e0921b3876b3a1df8a1c9f912e7f94342458022c2e84288015893d83c4d62a79"
 
 [[package]]
 name = "code2graph"
-version = "0.0.0"
+version = "0.1.0"
 dependencies = [
  "fluxbench",
  "rustc-hash",
@@ -272,7 +272,7 @@ dependencies = [
 
 [[package]]
 name = "code2graph-cli"
-version = "0.0.0"
+version = "0.1.0"
 dependencies = [
  "blake3",
  "clap",
@@ -295,7 +295,7 @@ dependencies = [
 
 [[package]]
 name = "code2graph-eval"
-version = "0.0.0"
+version = "0.1.0"
 dependencies = [
  "code2graph",
  "protobuf",
@@ -304,7 +304,7 @@ dependencies = [
 
 [[package]]
 name = "code2graph-node"
-version = "0.0.0"
+version = "0.1.0"
 dependencies = [
  "code2graph",
  "code2graph-query",
@@ -316,7 +316,7 @@ dependencies = [
 
 [[package]]
 name = "code2graph-py"
-version = "0.0.0"
+version = "0.1.0"
 dependencies = [
  "code2graph",
  "code2graph-query",
@@ -328,7 +328,7 @@ dependencies = [
 
 [[package]]
 name = "code2graph-query"
-version = "0.0.0"
+version = "0.1.0"
 dependencies = [
  "code2graph",
  "thiserror 2.0.21",

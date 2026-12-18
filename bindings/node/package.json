@@ -1,6 +1,6 @@
 {
   "name": "@nodedb-lab/code2graph",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Source code to structural graph facts — Node.js/Bun bindings",
   "license": "Apache-2.0",
   "repository": {
